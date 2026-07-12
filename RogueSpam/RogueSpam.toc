@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: RogueSpam
+## Notes: Filters ability-spam combat errors (energy, cooldowns, positional). /roguespam to toggle.
+## Author: richterlevania3 (3.3.5 rewrite) — original RogueSpam by Allara
+## Version: 1.0
+## SavedVariables: RogueSpamDB
+
+RogueSpam.lua
